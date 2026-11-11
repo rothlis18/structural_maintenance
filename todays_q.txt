@@ -1,0 +1,15 @@
+{
+    "date": "10.11.26",
+    "question": "## Challenge for 31.10.26:\n\nGiven a projected global population of 10 billion by 2050, and a rapidly increasing demand for energy, water, and food resources, how can we architect a resilient and sustainable global infrastructure system capable of supporting this growth while minimizing its environmental impact and ensuring equitable access to resources for all? \n\nThis system must be adaptable to unforeseen challenges, such as climate change and resource scarcity, and capable of leveraging emerging technologies like AI, blockchain, and renewable energy sources to optimize resource allocation, manage supply chains, and promote sustainable practices across all sectors. \n\n\nConsider the interconnectedness of these systems and the potential for cascading failures. What are the key system-level design considerations, trade-offs, and potential pitfalls that must be addressed to achieve a truly sustainable and equitable future?",
+    "owner_payable": "qwen2.5-coder:7b",
+    "owner_payable_type": "none",
+    "price_sats": 10000,
+    "locked": false,
+    "sovereign": false,
+    "double_count": 0,
+    "battle_active": false,
+    "last_bid_at": 0,
+    "last_paid_txid": null,
+    "updated_at": 1792731911,
+    "created_at": 1792722848
+}
